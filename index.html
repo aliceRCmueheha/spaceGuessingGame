@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Space Guessing Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="card game-card">
+        <p class="eyebrow">Space Guessing Game</p>
+        <h1>What’s that?</h1>
+        <p class="intro">Act like a science hotline operator and guess the planet from the clue.</p>
+
+        <div class="settings-panel">
+          <label class="toggle">
+            <input id="colorblind-toggle" name="colorblind" type="checkbox" />
+            <span>Color Blind Mode</span>
+          </label>
+          <label class="toggle">
+            <input id="big-text-toggle" name="bigtext" type="checkbox" />
+            <span>Bigger Letters</span>
+          </label>
+        </div>
+
+        <button id="start-btn" class="primary-btn" type="button">Start Game</button>
+
+        <div id="game-state" class="hidden">
+          <div class="stats-row">
+            <div class="stat-box">
+              <span>Score</span>
+              <strong id="score">0</strong>
+            </div>
+            <div class="stat-box">
+              <span>Round</span>
+              <strong id="round">0 / 5</strong>
+            </div>
+          </div>
+
+          <article class="clue-box">
+            <h2>Clue</h2>
+            <p id="clue">Press Start Game to begin.</p>
+          </article>
+
+          <form id="guess-form" class="guess-form" autocomplete="off">
+            <label for="guess">Your answer</label>
+            <div class="input-row">
+              <input id="guess" name="guess" type="text" placeholder="Type a planet name" />
+              <button type="submit">Guess</button>
+            </div>
+          </form>
+
+          <p id="feedback" class="feedback" aria-live="polite">Press Start Game to begin your space mission.</p>
+
+          <button id="restart-btn" class="ghost-btn" type="button">Restart Game</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
