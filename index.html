@@ -40,16 +40,49 @@
             </div>
             <div class="stat-box">
               <span>Round</span>
-              <strong id="round">0 / 5</strong>
+              <strong id="round">0 / 10</strong>
             </div>
           </div>
 
           <article class="clue-box">
             <h2>Clue</h2>
+            <img id="planet-image" class="planet-image" alt="Planet visualization" src="" />
             <p id="clue">Press Start Game to begin.</p>
+            <p id="difficulty" class="difficulty-badge" style="font-size: 0.85rem; margin-top: 8px;"></p>
           </article>
 
           <form id="guess-form" class="guess-form" autocomplete="off">
+            <label for="guess">Your answer</label>
+            <div class="input-row">
+              <input id="guess" name="guess" type="text" placeholder="Type a planet name" />
+              <button type="submit">Guess</button>
+            </div>
+          </form>
+
+          <p id="feedback" class="feedback" aria-live="polite">Press Start Game to begin your space mission.</p>
+
+          <button id="restart-btn" class="ghost-btn" type="button">Restart Game</button>
+        </div>
+      </section>
+
+      <aside id="info-panel" class="info-panel" aria-live="polite">
+        <button id="info-toggle" class="info-toggle" aria-expanded="true">Info</button>
+        <div id="info-tabs" class="info-tabs" role="tablist" aria-label="Reference categories"></div>
+        <div class="info-list-wrap">
+          <ul id="info-list" class="info-list" aria-label="Reference list"></ul>
+        </div>
+        <div class="info-content">
+          <img id="info-image" class="info-image" src="" alt="" />
+          <h3 id="info-title">Reference</h3>
+          <p id="info-desc">Select an entry from the list to view details about that world.</p>
+          <p id="info-origin" class="muted small"></p>
+        </div>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
             <label for="guess">Your answer</label>
             <div class="input-row">
               <input id="guess" name="guess" type="text" placeholder="Type a planet name" />
